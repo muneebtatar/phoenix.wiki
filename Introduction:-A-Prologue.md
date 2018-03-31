@@ -8,7 +8,7 @@ Millonme was death.
 
 My last chance of reviving Millionme was by switching the currency and changing the form factor. Instead of a downloadable app it would be an SMS-based application. This also helped me get of rid of the unnecessary bulk and junk the UI of an application comes with. Next, i needed an open currency without borders, an international and global currency, a currency of the internet. Bitcoin was just that. I had been introduced to Bitcoin and the cryptocurrency landscape in the beginning on 2017. My interest to learn more about Bitcoin was mainly because of two reasons.
 
-* I had started out in programming by first coding in C++. Knowing a digital currency was coded in that language peaked my interest.
+* I started out in programming by first coding in C++. Knowing a digital currency was coded in that language peaked my interest.
 * At that time i was learning about cryptography and data encryption. Here was Bitcoin, a real world implementation, that employed digital cryptography in innovative ways to reach it objectives.
 
 Thanks to the pseudo-anonymous nature of Bitcoin, i no longer had the need to require private information from my users. Requiring as less information as possible was a goal of Millionme. Information requires filling forms and typing. Nobody wants to waste their time doing that. That's a golden rule of design.
