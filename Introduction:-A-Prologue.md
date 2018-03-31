@@ -26,7 +26,7 @@ The response i received made me realize several problems.
 * In order for online lottery applications to function properly you need to build (enormous) trust. The problem is nobody is going to trust you. Why should they? The track record speaks for itself. I had been looking at this issue form the wrong angle. I don't need to build trust, i had to decrease the amount of trust the users need to put in me. I had to work toward building a trustless application.
 * How will the users know i didn't rig the lottery? How will they know i didn't select one of my friends as the winner? With a distributed and a decentralized network, i don't need to control the winner selection. The network can decide on winner among themselves. This way i have no authority over selection.
 
-With this, My idea was resurrected from the ashes like a phoenix. Not only did it use a cryptocurrency but it itself was now heavily influenced by it and other technologies such as Bittorrent tracker and Bittorrent.
+With this, my idea was resurrected from the ashes like a phoenix. Not only did it use a cryptocurrency but it itself was now heavily influenced by it and other technologies such as Bittorrent tracker and Bittorrent.
 
 <h2>Final words</h2>
 
