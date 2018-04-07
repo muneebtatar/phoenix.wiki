@@ -14,7 +14,7 @@ As a JSON object, the block consists of <a href="https://en.wikipedia.org/wiki/A
 * <code>BTCAddress</code>: The bitcoin address to which the winnings will be sent if the block wins.
 * <code>verificationTXID</code>: A bitcoin transaction ID which will be used in the verification process to check whether the user has paid the fee to join the round.
 
-<h2>The Round</h2>
+<h2>The round</h2>
 
 The Phoenix lottery consists of rounds. Each round has a goal of a specific BTC amount that has to be raised. After the amount is raised, a winner is decided upon between the nodes present in the network and the winnings are transferred to the bitcoin address of the winning block. The round is closed and a new round starts.
 
