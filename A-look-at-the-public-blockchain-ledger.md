@@ -10,7 +10,7 @@ As a JSON object, the block consists of <a href="https://en.wikipedia.org/wiki/A
 * <code>previousBlockHash</code>: The cryptographic hash of the previous block.
 * <code>blockPosition</code>: The numerical position of the block from the genesis block - which has a <code>blockPosition</code> of <code>0</code>.
 * <code>roundId</code>: The ID of the round to which the block belongs to.
-* <code>timestamp</code>: An UTC timestamp at which the block was created.
+* <code>timestamp</code>: A Unix timestamp at which the block was created.
 * <code>BTCAddress</code>: The bitcoin address to which the winnings will be sent if the block wins.
 * <code>verificationTXID</code>: A bitcoin transaction ID which will be used in the verification process to check whether the user has paid the fee to join the round.
 
